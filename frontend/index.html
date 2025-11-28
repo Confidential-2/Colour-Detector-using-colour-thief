@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Universal Color Palette Extractor</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card">
+        <header>
+          <h1>Universal Color Palette Extractor</h1>
+          <p>
+            Upload AI, EPS, JPEG, JPG, PDF, PNG, SVG, or WEBP files to convert
+            and extract the dominant color plus palette.
+          </p>
+        </header>
+
+        <div class="upload-area" id="dropZone">
+          <input
+            type="file"
+            id="fileInput"
+            accept=".ai,.eps,.jpeg,.jpg,.pdf,.png,.svg,.webp"
+          />
+          <p>Drag &amp; drop or click to choose a file</p>
+        </div>
+
+        <button id="uploadBtn">Upload &amp; Generate Palette</button>
+
+        <p class="status-text" id="statusText"></p>
+
+        <section class="preview-section">
+          <div class="image-preview">
+            <img id="previewImage" alt="Converted Preview" />
+          </div>
+          <div class="palette-info">
+            <div class="dominant-color">
+              <h2>Dominant Color</h2>
+              <div id="dominantColorTile" class="color-tile">
+                <span class="rgb"></span>
+                <span class="hex"></span>
+              </div>
+            </div>
+            <div class="palette-grid" id="paletteGrid"></div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
